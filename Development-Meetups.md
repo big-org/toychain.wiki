@@ -9,3 +9,6 @@
 ## 3. RecordList session | April 1, 2016
 
 > Decided on maintaining branches by each; arrived at consensus on how RecordList will be implemented.
+
+## 4. Refactoring | August 23, 2016 
+> Started implementing the toychain node 
