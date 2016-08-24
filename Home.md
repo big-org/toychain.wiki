@@ -9,8 +9,7 @@ We have decided to divide ToyChain into several independent projects each handli
 3. [`ToyChain:: Block`][block]
 
 ## Next session
-
-Friday July 15 at 6:00 pm @ experion.
+See [Development Meetups](https://github.com/big-org/toychain/wiki/Development-Meetups)
 
 [record]: https://github.com/big-org/toychain/wiki/ToyChain::Record
 [recordlist]: https://github.com/big-org/toychain/wiki/ToyChain::RecordList
